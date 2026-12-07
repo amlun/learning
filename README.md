@@ -1,2 +1,3 @@
-# baidu-ocr
-百度云OCR Go SDK
+# learning
+
+算法学习
